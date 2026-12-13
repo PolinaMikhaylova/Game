@@ -3,6 +3,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        int a = 10;
         String castle = "\uD83C\uDFF0";
 
         int sizeBoard = 5;
